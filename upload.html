@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaVid - Upload</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>⚡ NovaVid</h2>
+            </div>
+            <div class="nav-links">
+                <a href="home.html">🏠 Home</a>
+                <a href="upload.html" class="active">➕ Upload</a>
+                <a href="profile.html">👤 Profile</a>
+                <a href="#" id="logoutBtn">🚪 Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Upload Content -->
+    <div class="container">
+        <div class="upload-container">
+            <h2>Upload Konten</h2>
+            <form id="uploadForm">
+                <div class="form-group">
+                    <label>Pilih Gambar atau Video</label>
+                    <input type="file" id="fileInput" accept="image/*,video/*" required>
+                    <div id="filePreview" class="file-preview"></div>
+                </div>
+                <div class="form-group">
+                    <label>Caption</label>
+                    <textarea id="captionInput" placeholder="Tulis caption..." rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Upload</button>
+            </form>
+            <div id="uploadMessage" class="message"></div>
+            <div id="uploadProgress" class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="upload.js"></script>
+</body>
+</html>
